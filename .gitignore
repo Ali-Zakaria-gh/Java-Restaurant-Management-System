@@ -1,0 +1,16 @@
+# Java compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Local JDBC connector folder (download separately per README)
+mysql-connector-j*/
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
