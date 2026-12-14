@@ -1,6 +1,19 @@
 # Java Restaurant Management & Ordering System
 
-A desktop **Fine-Dining Restaurant Management & Ordering System** built with **Java Swing** and **MySQL (JDBC)** following Object-Oriented Programming (OOP) principles.
+A desktop **Fine-Dining Restaurant Management & Ordering System** (**M.A.T.H. Kitchen**) built with **Java Swing** and **MySQL (JDBC)** following Object-Oriented Programming (OOP) principles.
+
+---
+
+## Screenshots
+
+### Welcome Screen
+![M.A.T.H. Kitchen Home Screen](docs/screenshots/home.png)
+
+### Interactive Fine-Dining Menu Catalog
+![M.A.T.H. Kitchen Menu Catalog](docs/screenshots/menu.png)
+
+### User Authentication
+![M.A.T.H. Kitchen Sign In](docs/screenshots/login.png)
 
 ---
 
